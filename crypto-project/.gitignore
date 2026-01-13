@@ -1,1 +1,41 @@
-﻿
+﻿# Data files (too large for Git)
+data/raw/*.csv
+data/processed/*.csv
+data/interim/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files (can be large)
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.pth
+
+# Logs
+*.log
+logs/
